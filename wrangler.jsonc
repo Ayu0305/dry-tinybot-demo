@@ -1,0 +1,10 @@
+{
+  "name": "dry-tinybot-demo",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "workers_dev": true
+}
